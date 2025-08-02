@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     
+    <link rel="stylesheet" href="css/all.min.css">
+    <link rel="stylesheet" href="css/bootstrap.min.css">
+    <link rel="stylesheet" href="css/style.css">
+    <title>test</title>
+   
+
+</head>
+<body>
+
+  <div class="container">
+    <h1 class="title">Bookmarker</h1>
+    <hr>
+    <br>
+   
+    <h2>
+      <i class=" fa-solid fa-bookmark">
+      </i>
+      "Bookmark your favorite sites"
+      <i class=" fa-solid fa-bookmark">
+      </i>
+    </h2>
+ <br>
+    <form id="bookmark-form">
+      <label for="siteName"> 
+      <i class="fa-solid fa-book-bookmark pe-2">
+
+      </i>
+    Site Name
+    </label>
+      <input type="text" id="siteName" placeholder="Bookmark Name" required />
+
+      <label for="siteUrl">
+        <i class="fa-solid fa-link pe-2">
+
+        </i>
+      Site URL
+      </label>
+      </label>
+
+      <input type="text" id="siteUrl" placeholder="Website URL" required />
+
+      <button type="submit">Submit</button>
+    </form>
+
+    <table id="bookmarksTable">
+      <thead>
+        <tr>
+          <th>Index</th>
+          <th>Website Name</th>
+          <th>Visit</th>
+          <th>Delete</th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+  
+ 
+  <!-- <section class="gallary py-5">
+    <div class="container">
+      <div class="row gy-3">
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/07.png" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/08.jpg" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/09.jpg" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+  
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/10.jpg" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/11jpg.jpg" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+        <div class="col-md-4">
+          <div class='item position-relative overflow-hidden'>
+            <img src="images/counters-bg.jpg" class="w-100" alt="">
+            <div class="caption bg-white py-2 position-absolute">
+              <h3>Tiltle</h3>
+              <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Tempore sed corporis hic voluptatum quis ducimus fuga mollitia, quaerat nemo consequuntur, provident quae placeat? Libero voluptatibus, culpa nesciunt in doloremque aspernatur.</p>
+            </div>
+          </div>
+        </div>
+  
+      </div>
+    </div>
+  </section>
+  
+  
+  
+  <div class=" d-none lightContainer d-flex justify-content-center align-items-center position-fixed top-0 bottom-0 start-0 end-0">
+  <div class="box d-flex position-relative align-items-center justify-content-between">
+    <i class="fa-solid fa-arrow-left text-white" ></i>
+    <i id="closeIcon" class="fa-solid position-absolute fa-close text-white" ></i>
+    <i class="fa-solid fa-arrow-right text-white" ></i>
+  
+  </div>
+  </div> -->
+  
+
+ <!-- <div class="container py-5">
+  <div class="formInput ">
+    <div class="form-floating mb-3 ">
+      <input oninput="validateAllInputs(this)" type="text" class="form-control " id="productName" placeholder="productName">
+      <div class="alert alert-danger d-none">
+      must start with capital letter min 3 max 5
+      </div>
+      <label for="productName">product Name</label>
+    </div>
+  
+    <div class="form-floating mb-3 ">
+      <input oninput="validateAllInputs(this)" type="text" class="form-control" id="productPrice" placeholder="productPrice">
+      <div class="alert alert-danger d-none">
+        range from 100 to 10000
+        </div>
+      <label for="productPrice">productPrice</label>
+    </div>
+      <div class="form-floating mb-3 ">
+      <input type="file" multiple accept="images/*" class="form-control" id="productImg" placeholder="productImg">
+   
+      <label for="productImg">product Img</label>
+    </div>
+      <div class=" mb-3 ">
+      
+      <label for="productCategory">product Category</label>
+      <select oninput="validateAllInputs(this)" class="form-select my-2" id="productCategory">
+        <option> laptop</option>
+        <option> screens</option>
+        <option> mobiles</option>
+      </select>
+      <div class="alert alert-danger d-none">
+        laptop or mobiles or screens 
+        </div>
+    </div>
+    <div class="form-floating mb-3 ">
+    <textarea oninput="validateAllInputs(this)" id="productDesc" class="form-control"></textarea>
+    <div class="alert alert-danger d-none">
+      must any char or secial char min 0 max 6
+      </div>  
+    <label for="productDesc">product Desc</label>
+    </div>
+    <button id="addBtn" onclick="AddProduct()" class="btn btn-info"> Add Product  </button>
+    <button onclick="updateProduct()" id="updateBtn" class="btn btn-warning "> update Product  </button>
+  </div>
+</div>
+
+ <div class="container">
+  <input oninput="searchProduct()" id="searchBtn" type="text" class="form-control">
+  <div class="row" id="myRow">
+
+  </div>
+ </div>   -->
+
+<!-- <div id="demo"></div> -->
+
+
+ <!--  <div class="container py-5">
+    <div class="formInputs">
+      <div class="form-floating mb-3">
+        <input type="text" class="form-control" id="productName" placeholder="productName">
+        <label for="productName">Product Name</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <input type="text" class="form-control" id="productPrice" placeholder="productPrice">
+        <label for="productPrice">Product price</label>
+      </div>
+
+      <div class="form-floating mb-3">
+        <input type="file" class="form-control" id="productImage" placeholder="product Image">
+        <label for="productImage">Product Image</label>
+      </div>
+
+      <div class=" mb-3">
+       
+        <label for="productCategory">product Category</label>
+        <select class="form-select my-2"  id="productCategory">
+          <option>laptop</option>
+          <option>screens</option>
+          <option>mobile</option>
+        </select>
+      </div>
+
+
+      <div class="form-floating mb-3">
+      <textarea id="productDesc" class="form-control"></textarea>
+        <label for="productDesc">Product Desc</label>
+      </div>
+
+
+      <button onclick="addProduct()" class="btn btn-info">Add Product</button>
+
+    
+
+    </div>
+
+  </div> -->
+
+
+
+
+<!--   <div class="container">
+    <div class="row" id="myRow"> -->
+     
+
+
+ <!--    </div>
+
+  </div> -->
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+ <script src="js/bootstrap.bundle.min.js"></script>
+  <script src="js/main.js" ></script>
+</body>
+</html>
